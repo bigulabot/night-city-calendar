@@ -1,8 +1,8 @@
 {
   "version": 1,
   "campaignId": "night-city-2045",
-  "revision": "1789238438639-eh505ppgrji",
-  "currentDay": "2045-08-08",
+  "revision": "1796637770672-avw99h0cmsi",
+  "currentDay": "2045-08-09",
   "events": [
     {
       "id": "event-1789237796053-uq7wli7jixf",
@@ -28,8 +28,8 @@
       "type": "deadline",
       "start": "2045-09-01",
       "end": "2045-09-01",
-      "played": "",
-      "notes": ""
+      "notes": "",
+      "played": ""
     }
   ]
 }
