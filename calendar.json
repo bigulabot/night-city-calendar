@@ -1,7 +1,7 @@
 {
   "version": 1,
   "campaignId": "night-city-2045",
-  "revision": "1796638900933-qh05a4544r",
+  "revision": "1796639842229-4eioch8e4oa",
   "currentDay": "2045-12-04",
   "events": [
     {
@@ -21,6 +21,15 @@
       "end": "2045-08-08",
       "notes": "Crew investigates the supposed kidnapping of of Aisha. ",
       "played": ""
+    },
+    {
+      "id": "event-1796639842225-ps1lta0ll9",
+      "title": "RCL Shipment Delivery",
+      "type": "event",
+      "start": "2045-12-07",
+      "end": "2045-12-07",
+      "played": "",
+      "notes": ""
     }
   ]
 }
