@@ -1,7 +1,7 @@
 {
   "version": 1,
   "campaignId": "night-city-2045",
-  "revision": "1796637893132-r54unma4xlq",
+  "revision": "1796638900933-qh05a4544r",
   "currentDay": "2045-12-04",
   "events": [
     {
@@ -20,15 +20,6 @@
       "start": "2045-08-05",
       "end": "2045-08-08",
       "notes": "Crew investigates the supposed kidnapping of of Aisha. ",
-      "played": ""
-    },
-    {
-      "id": "event-1789238438636-c27p70d5jjk",
-      "title": "RENT!!!",
-      "type": "deadline",
-      "start": "2045-09-01",
-      "end": "2045-09-01",
-      "notes": "",
       "played": ""
     }
   ]
